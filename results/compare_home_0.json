@@ -1,0 +1,84 @@
+{
+ "bits": {
+  "no habit": 5.1359,
+  "habit": 5.1154,
+  "scrambled habit": 5.1366,
+  "knows the law (floor)": 4.9686,
+  "all six awake": 5.0011,
+  "best single law": 5.3489,
+  "nothing changes": 5.6682
+ },
+ "waste": {
+  "no habit": 0.1673,
+  "habit": 0.1468,
+  "scrambled habit": 0.168,
+  "all six awake": 0.0325
+ },
+ "habit_minus_none": [
+  -0.0205,
+  -0.02433,
+  -0.01664
+ ],
+ "scrambled_minus_none": [
+  0.00073,
+  -0.00148,
+  0.003
+ ],
+ "by_tuning": [
+  -0.02199999988079071,
+  -0.024000000208616257,
+  -0.01549999974668026
+ ],
+ "wrong_frames_in_15_after_switch": {
+  "no habit": 7.78,
+  "habit": 6.88,
+  "scrambled habit": 7.87
+ },
+ "w": [
+  [
+   -0.79,
+   0.503,
+   -0.154
+  ],
+  [
+   2.556,
+   0.723,
+   0.128
+  ],
+  [
+   1.283,
+   0.819,
+   0.05
+  ]
+ ],
+ "params": {
+  "no habit": {
+   "ret": 0.4768,
+   "theta": 0.4327,
+   "probation": 0.6212,
+   "cap": 0.2656,
+   "bad": 0.7903,
+   "rho": 0.9883,
+   "w": -0.7899
+  },
+  "habit": {
+   "ret": 0.5169,
+   "theta": 0.5852,
+   "probation": 0.8087,
+   "cap": 0.3422,
+   "bad": 0.7368,
+   "rho": 0.9936,
+   "w": 0.5025
+  },
+  "scrambled habit": {
+   "ret": 0.5611,
+   "theta": 0.5329,
+   "probation": 0.6736,
+   "cap": 0.2942,
+   "bad": 0.7532,
+   "rho": 0.9873,
+   "w": -0.1535
+  }
+ },
+ "usual": 4.734145164489746
+}
